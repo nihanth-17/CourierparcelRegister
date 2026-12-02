@@ -1,0 +1,5 @@
+=== COURIER PARCEL REPORT ===
+BOOKED parcels: 0
+DISPATCHED parcels: 0
+DELIVERED parcels: 3
+Total Booking Charges: Rs 300
